@@ -45,7 +45,7 @@ air_quality_prediction/
 
 1. **Clone and navigate to the project directory:**
    ```bash
-   cd /Users/adityayadav/ML_PROJECTS/air_quality_prediction
+   cd /Users/toshifali/ML_PROJECTS/air_quality_prediction
    ```
 
 2. **Create and activate a virtual environment:**
